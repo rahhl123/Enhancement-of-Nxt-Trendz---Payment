@@ -1,0 +1,67 @@
+/* Popup Container */
+
+.payment-popup {
+  background-color: #ffffff;
+  padding: 20px;
+  width: 350px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.payment-popup h1 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+/* Payment Options */
+
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.payment-options label {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* Payment Summary */
+
+.payment-summary {
+  background-color: #f1f5f9;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.payment-summary p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* Confirm Button */
+
+.confirm-button {
+  background-color: #0b69ff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.confirm-button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* Success Message */
+
+.success-message {
+  margin-top: 10px;
+  color: #2dca73;
+  font-weight: 500;
+  font-size: 14px;
+}
